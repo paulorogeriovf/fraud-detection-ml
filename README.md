@@ -65,3 +65,6 @@ O projeto será desenvolvido utilizando Google Colab e Python em ambiente local,
 ---
 
 Projeto desenvolvido como desafio prático de Machine Learning, com foco em análise de dados, classificação e detecção de fraudes.
+## Executar no Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/paulorogeriovf/fraud-detection-ml/blob/main/notebooks/fraud_detection.ipynb)
