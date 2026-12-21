@@ -54,7 +54,12 @@ Os resultados serão apresentados após a execução dos experimentos, incluindo
 
 ## Ambiente de desenvolvimento
 
-O projeto será desenvolvido utilizando Google Colab e Python em ambiente local, com notebooks Jupyter.
+O projeto está sendo desenvolvido em etapas, utilizando diferentes ambientes:
+
+- **Google Colab:** ambiente utilizado para o desenvolvimento inicial, experimentação e treinamento dos modelos por meio de notebooks Jupyter.
+- **Ambiente local (Python):** implementação planejada para execução e desenvolvimento diretamente na máquina local, utilizando Visual Studio Code e Jupyter Notebook.
+
+O objetivo é manter as implementações organizadas e reproduzíveis, utilizando o mesmo conjunto de dados e metodologia.
 
 ---
 
