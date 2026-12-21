@@ -56,12 +56,6 @@ Os resultados serão apresentados após a execução dos experimentos, incluindo
 
 O projeto será desenvolvido utilizando Google Colab e Python em ambiente local, com notebooks Jupyter.
 
-## Autor
-
-**Paulo Rogério**
-
-[GitHub](https://github.com/paulorogeriovf)
-
 ---
 
 Projeto desenvolvido como desafio prático de Machine Learning, com foco em análise de dados, classificação e detecção de fraudes.
